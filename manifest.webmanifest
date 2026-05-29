@@ -1,10 +1,10 @@
 {
-  "name": "Fuhao Emoji & Symbols",
+  "name": "VagaTools Fuhao",
   "short_name": "Fuhao",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fff8ef",
-  "theme_color": "#fff8ef",
+  "background_color": "#fbf8f1",
+  "theme_color": "#fbf8f1",
   "icons": [
     {
       "src": "/assets/favicon.svg",

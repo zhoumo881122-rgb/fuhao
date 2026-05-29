@@ -1,20 +1,16 @@
-# Fuhao Emoji & Symbols
+# VagaTools Fuhao
 
-Static multilingual emoji and symbol copy-paste site for `fuhao.vagatools.com`.
+Static multilingual special-symbols copy-paste website for `fuhao.vagatools.com`.
 
-## Deploy on GitHub Pages
+## GitHub Pages
 
-1. Push this folder to a GitHub repository.
-2. In repository settings, enable GitHub Pages from the default branch root.
-3. Point the domain DNS CNAME record to `<github-username>.github.io`.
-4. Keep the included `CNAME` file with `fuhao.vagatools.com`.
+1. Push this folder to GitHub.
+2. Enable GitHub Pages from the default branch root.
+3. Add a DNS CNAME record from `fuhao.vagatools.com` to your GitHub Pages host.
+4. Keep the included `CNAME`, `robots.txt`, `sitemap.xml`, `ads.txt`, and `.nojekyll` files.
 
-## Update pages
-
-Edit `site.config.mjs`, `assets/data.js`, or `assets/i18n.js`, then run:
+## Regenerate pages
 
 ```bash
 node scripts/build-pages.mjs
 ```
-
-The generated pages include hreflang, canonical URLs, sitemap, robots.txt, ads.txt and the AdSense script.
